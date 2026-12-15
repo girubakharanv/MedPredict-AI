@@ -352,7 +352,7 @@ The following improvements are **planned** and **not yet implemented**:
 - **College:** Saranathan College of Engineering
 - **GitHub:** [https://github.com/girubakharanv](https://github.com/girubakharanv)
 - **LinkedIn:** [https://www.linkedin.com/in/girubakharanv/](https://www.linkedin.com/in/girubakharanv/)
-- **Email:** `[YOUR_EMAIL_ADDRESS]`
+- **Email:** [girubakharanv@gmail.com](girubakharanv@gamil.com)
 
 ---
 
