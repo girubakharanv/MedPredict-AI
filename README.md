@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 <br/>
@@ -371,3 +372,6 @@ Built with open-source libraries and tools from the Python data science ecosyste
 ## License
 
 A `LICENSE` file has not yet been added to this repository, and a software license has not been specified.
+=======
+# MedPredict-AI
+>>>>>>> 3b748b9081d7d50abb32c9071a116c67fe6ea0ce
